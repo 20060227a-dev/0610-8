@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 技術在精準農藥噴灑之應用與環境永續挑戰</title>
+  <style>
+    :root { --green:#0f5f3b; --light:#f3f8ef; --accent:#38a169; --dark:#183028; --line:#dbe7d5; }
+    * { box-sizing:border-box; scroll-behavior:smooth; }
+    body { margin:0; font-family:"Noto Sans TC","Microsoft JhengHei",Arial,sans-serif; color:#20332b; background:#fbfdf9; line-height:1.75; }
+    header { min-height:84vh; color:white; background:linear-gradient(135deg,rgba(8,48,31,.92),rgba(23,118,72,.78)), url('assets/member-photo-3.jpg') center/cover fixed; display:flex; align-items:center; }
+    .wrap { width:min(1120px,92%); margin:auto; }
+    nav { position:sticky; top:0; z-index:10; background:rgba(255,255,255,.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+    nav .wrap { display:flex; justify-content:space-between; align-items:center; gap:18px; padding:12px 0; }
+    nav a { color:var(--dark); text-decoration:none; margin-left:16px; font-weight:700; }
+    .brand { color:var(--green); font-weight:900; }
+    .hero { max-width:900px; padding:64px 0; }
+    .tag { display:inline-block; padding:6px 14px; border:1px solid rgba(255,255,255,.55); border-radius:999px; margin-bottom:18px; }
+    h1 { font-size:clamp(2.1rem,5vw,4.6rem); line-height:1.18; margin:0 0 18px; }
+    h2 { font-size:2rem; color:var(--green); margin:0 0 18px; }
+    h3 { margin:.1rem 0; color:var(--dark); }
+    .hero p { font-size:1.15rem; max-width:780px; }
+    .btns { display:flex; gap:14px; flex-wrap:wrap; margin-top:28px; }
+    .btn { display:inline-block; padding:12px 18px; border-radius:12px; background:var(--green); color:white; text-decoration:none; font-weight:800; border:0; }
+    .btn.secondary { background:white; color:var(--green); }
+    section { padding:74px 0; }
+    .grid { display:grid; gap:22px; }
+    .intro-grid { grid-template-columns:1.1fr .9fr; align-items:start; }
+    .card, .finding, .member-card { background:white; border:1px solid var(--line); border-radius:22px; box-shadow:0 12px 28px rgba(18,80,45,.08); }
+    .card { padding:28px; }
+    .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:24px; }
+    .stat { background:var(--light); padding:18px; border-radius:18px; text-align:center; }
+    .stat b { display:block; font-size:2rem; color:var(--green); }
+    .members { grid-template-columns:1fr; }
+    .member-card { display:grid; grid-template-columns:260px 1fr; gap:26px; padding:24px; align-items:start; }
+    .member-card img { width:100%; aspect-ratio:3/4; object-fit:cover; border-radius:18px; background:#eee; }
+    .member-id { margin:0; color:var(--accent); font-weight:900; }
+    .member-card span { display:inline-block; color:var(--green); font-weight:800; margin-bottom:10px; }
+    .findings { grid-template-columns:repeat(2,1fr); }
+    .finding { padding:24px; }
+    .finding strong { color:var(--green); font-size:1.1rem; }
+    .media { width:100%; border:0; border-radius:18px; background:#111; box-shadow:0 12px 28px rgba(0,0,0,.12); }
+    iframe { height:620px; }
+    video, audio { width:100%; }
+    .download-row { display:flex; gap:12px; flex-wrap:wrap; margin:16px 0 0; }
+    footer { background:var(--dark); color:white; padding:34px 0; text-align:center; }
+    @media (max-width:850px) { nav .links { display:none; } .intro-grid,.findings { grid-template-columns:1fr; } .stats { grid-template-columns:1fr; } .member-card { grid-template-columns:1fr; } iframe { height:480px; } }
+  </style>
+</head>
+<body>
+  <nav><div class="wrap"><div class="brand">AI Precision Agriculture</div><div class="links"><a href="#about">專題介紹</a><a href="#team">團隊</a><a href="#report">報告</a><a href="#slides">簡報</a><a href="#podcast">Podcast</a><a href="#video">Video</a></div></div></nav>
+  <header><div class="wrap hero"><span class="tag">智慧農業 × 精準施藥 × 環境永續</span><h1>AI 技術在精準農藥噴灑之應用與環境永續挑戰</h1><p>本研究聚焦 AI 在精準農藥噴灑中的應用，探討無人機、高光譜影像、物聯網監測與影像辨識模型如何協助農業降低農藥使用、提升作業效率，並回應食安、生態保育與小農轉型等永續挑戰。</p><div class="btns"><a class="btn secondary" href="#report">閱讀研究報告</a><a class="btn" href="#findings">查看研究發現</a></div></div></header>
+  <main>
+    <section id="about"><div class="wrap grid intro-grid"><div><h2>專題介紹</h2><p>傳統農藥噴灑常以全區定量方式進行，容易造成藥劑浪費、土壤負擔與生態衝擊。本專題以「精準農藥噴灑」為核心，整理 AI 影像辨識、遙測分析、IoT 感測平台與無人植保機的應用，分析這些技術如何協助農民從經驗判斷走向數據決策。</p><p>研究也關注技術導入後的產業問題，包括設備成本、小農使用門檻、數據平台建置，以及如何建立透明產銷履歷，讓智慧農業不只提高效率，也能支持環境永續與品牌信任。</p></div><div class="card"><h3>研究摘要</h3><p>研究指出，AI 精準施藥能透過病蟲害辨識、雜草偵測與環境資料回傳，協助農民更精準地決定噴灑位置與用量。整體而言，AI 技術有機會成為推動化學農藥減量、改善農業缺工與提升農產品價值的重要工具。</p><div class="stats"><div class="stat"><b>80%+</b>病害辨識</div><div class="stat"><b>50%</b>農藥減量</div><div class="stat"><b>4–6</b>甲／小時</div></div></div></div></section>
+    <section id="team"><div class="wrap"><h2>團隊成員介紹</h2><div class="grid members">
+        <article class="member-card">
+          <img src="assets/member-photo-1.jpg" alt="黎胤呈照片" loading="lazy">
+          <div>
+            <p class="member-id">B11350006</p>
+            <h3>黎胤呈</h3>
+            <span>資料整理與簡報協作</span>
+            <p>我叫黎胤呈，目前就讀於屏東科技大學農企業管理系二年級。我的個性認真負責，喜歡學習新事物，也樂於與人交流合作。在校期間，我除了學習農業經營管理、行銷、統計分析等專業知識外，也積極參與各項課程報告與實務活動，培養問題分析及團隊合作能力。目前我在甘蔗媽媽擔任工讀生，透過第一線服務工作，學習顧客服務、產品製作以及門市營運管理，讓我更了解服務業的經營模式，也提升了我的溝通能力與應變能力。這段工作經驗讓我體會到良好的服務品質與經營管理對企業的重要性。參與本專題時，我主要協助資料蒐集、內容整理與成果呈現，並從 AI 精準農藥噴灑的案例中理解科技導入農業後，如何同時改善效率、降低環境負擔與提升農產品價值。未來我希望能結合在大學所學的農企業管理知識與實務經驗，回家協助經營家中的早餐店，並透過數位行銷、品牌經營及創新管理等方式，提升店家的競爭力與市場知名度。我期許自己能持續學習、累積經驗，成為兼具專業知識與實務能力的人才，為未來創造更多發展機會。</p>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <img src="assets/member-photo-2.jpg" alt="黃啓勝照片" loading="lazy">
+          <div>
+            <p class="member-id">B11350024</p>
+            <h3>黃啓勝</h3>
+            <span>研究統整與網站製作</span>
+            <p>您好，我是黃啓勝，目前就讀於國立屏東科技大學農企業管理系。我是一位主張理性與行動並重的團隊成員，始終相信真正的領導力不只是下達指令，而是在混亂中理出邏輯，並帶著團隊一起將計畫執行落地。我的專業基礎建立在農業生產管理、行銷分析與財務管理等課程訓練之上，也透過統計與資料分析學習，培養用數據判斷問題的能力。受惠於屏科大重視實作與務實的培育，我養成接地氣的觀察力，能嘗試從農民、企業與消費者三個角度思考農業科技的導入價值。在本次專題中，我負責協助研究主題統整、網站架構規劃與成果展示設計，希望把 AI 精準農藥噴灑這個較技術性的議題，轉化成一般讀者也能理解的內容。我特別關注 AI 如何幫助農業從經驗判斷走向數據決策，例如透過無人機、高光譜影像與物聯網平台降低農藥使用量，同時兼顧作物產量與環境永續。未來我也期望持續累積農企業管理與數位科技應用能力，成為能連結產地需求、市場策略與智慧農業技術的人才。</p>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <img src="assets/member-photo-3.jpg" alt="李奇達照片" loading="lazy">
+          <div>
+            <p class="member-id">B11350042</p>
+            <h3>李奇達</h3>
+            <span>研究討論與內容校閱</span>
+            <p>大家好，我叫李奇達，目前就讀於屏東科技大學農企業管理系。我的個性溫和、有責任感，做事情習慣先規劃再執行，也願意主動學習新的知識與技能。平時我喜歡觀察周遭事物並思考問題，因此在面對課業、報告或團隊任務時，能夠耐心分析狀況並尋找解決方法。在人際互動方面，我重視誠信與合作，能夠與同學、朋友保持良好的相處關係。雖然剛開始接觸陌生環境時比較慢熱，但熟悉之後會積極參與討論與團隊合作，並願意傾聽不同的意見。在這次研究專題中，我參與資料討論、內容校閱與成果整理，透過 AI 精準農藥噴灑的案例，我更了解智慧農業不只是使用高科技設備，也牽涉到農民成本、環境保護、食品安全與產業轉型等問題。這讓我體會到農企業管理系所學不只是在課堂上，也能運用在實際產業議題分析。課餘時間我喜歡接觸各種新事物，例如閱讀、聽音樂以及學習自己感興趣的技能。我認為學習不只是為了獲得知識，更是培養解決問題與持續成長的能力。未來我期望能持續精進專業能力，培養更完整的實務經驗，並將所學運用在工作與生活中，成為能獨立思考、勇於學習且對團隊有所貢獻的人。</p>
+          </div>
+        </article></div></div></section>
+    <section id="findings"><div class="wrap"><h2>研究發現</h2><div class="grid findings"><article class="finding"><strong>1. AI 辨識準確度已具備實務潛力</strong><p>透過 UAV 高光譜影像、PCA、k-means 與 YOLOv3 等技術，稻作病害辨識相符率可達 80% 以上，產量預估準確率也能超過 90%。</p></article>
+<article class="finding"><strong>2. 精準噴灑能明顯減少農藥使用</strong><p>AI 精準無人機作業可依照病蟲害或雜草位置進行特定位點管理，研究整理顯示農藥使用量可降至傳統方式的 50%。</p></article>
+<article class="finding"><strong>3. 作業效率與人員安全同步提升</strong><p>傳統拖拉機約 1–2 甲／小時，植保機可達 4–6 甲／小時，且操作者能遠端控制，降低接觸劇毒農藥的風險。</p></article>
+<article class="finding"><strong>4. AI 有助於環境永續與品牌信任</strong><p>雲端平台可自動記錄施藥次數與用量，形成透明產銷履歷，也能搭配生物抑制劑降低對蜜蜂與土壤生態的衝擊。</p></article>
+<article class="finding"><strong>5. 導入關鍵仍在成本與數位落差</strong><p>高光譜儀、物聯網設備與雲端運算成本仍是小農挑戰，未來需透過 Edge AI、智農聯盟與無線農場降低門檻。</p></article></div></div></section>
+    <section id="report"><div class="wrap"><h2>完整研究報告</h2><p>可直接在網頁中瀏覽 PDF，也可下載保存。</p><iframe class="media" src="assets/research-report.pdf"></iframe><div class="download-row"><a class="btn" href="assets/research-report.pdf" download>下載研究報告 PDF</a></div></div></section>
+    <section id="slides"><div class="wrap"><h2>簡報成果</h2><p>10 頁 PPT 已轉成 PDF，可嵌入瀏覽與下載。</p><iframe class="media" src="assets/presentation.pdf"></iframe><div class="download-row"><a class="btn" href="assets/presentation.pdf" download>下載簡報 PDF</a></div></div></section>
+    <section id="podcast"><div class="wrap"><h2>Podcast</h2><p>主題：AI 噴藥救地球：精準農業的永續革命</p><audio class="media" controls preload="metadata" src="assets/podcast.mp3">您的瀏覽器不支援音訊播放。</audio><div class="download-row"><a class="btn" href="assets/podcast.mp3" download>下載 Podcast MP3</a><a class="btn" href="assets/podcast-transcript.pdf" download>下載逐字稿 PDF</a></div><iframe class="media" style="margin-top:18px;height:520px" src="assets/podcast-transcript.pdf"></iframe></div></section>
+    <section id="video"><div class="wrap"><h2>Video Overview</h2><p>可直接播放 MP4 教學影片。</p><video class="media" controls preload="metadata" src="assets/video-overview.mp4">您的瀏覽器不支援影片播放。</video><div class="download-row"><a class="btn" href="assets/video-overview.mp4" download>下載 Video Overview MP4</a></div></div></section>
+  </main>
+  <footer><div class="wrap">© 2026 AI 技術在精準農藥噴灑之應用與環境永續挑戰｜GitHub Pages 研究成果網站</div></footer>
+</body>
+</html>
